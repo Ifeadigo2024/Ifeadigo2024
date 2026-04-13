@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Nizuteck 👋
 
-<!--
-**Ifeadigo2024/Ifeadigo2024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build clean digital experiences — from design to full systems.
 
-Here are some ideas to get you started:
+## 🚀 What I do
+- 🎨 Graphics Design
+- 🎬 Video Editing
+- 💻 Web Development
+- 📡 Live Streaming Setup
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Current Focus
+- Building scalable web systems
+- Creating content around tech + clarity
+
+## 🔧 Tools
+HTML • CSS • JavaScript • Firebase • Supabase • Flutterwave
+
+## 📫 Reach me
+- Instagram: @nizuteck
+- tik tok: @.nizuteck
+- Twitter/X: @nizuteck
